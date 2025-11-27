@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Projeto_trokei" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Cores personalizadas -->
+        <item name="colorPrimary">@color/primary_orange</item>
+        <item name="colorPrimaryContainer">@color/primary_orange_container</item>
+        <item name="colorOnPrimary">@color/on_primary_orange</item>
+    </style>
+
+    <style name="Theme.Projeto_trokei" parent="Base.Theme.Projeto_trokei" />
+</resources>
